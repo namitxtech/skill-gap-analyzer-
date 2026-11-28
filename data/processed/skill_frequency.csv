@@ -1,0 +1,40 @@
+skill,category,count,percent_of_postings
+SQL,Programming & Query Languages,187,63.4
+Communication,Soft Skills,164,55.6
+Python,Programming & Query Languages,158,53.6
+Power BI,Visualization Tools,137,46.4
+Problem Solving,Soft Skills,127,43.1
+Presentation,Soft Skills,100,33.9
+Excel,Tools,96,32.5
+Cross-functional Collaboration,Soft Skills,94,31.9
+Data Quality,Data Engineering,85,28.8
+Tableau,Visualization Tools,79,26.8
+Statistics,Statistics & Experimentation,76,25.8
+Pandas,Programming & Query Languages,74,25.1
+ETL,Data Engineering,67,22.7
+Data Modeling,Data Engineering,66,22.4
+A/B Testing,Statistics & Experimentation,64,21.7
+Snowflake,Data Engineering,62,21.0
+Git,Tools,59,20.0
+Generative AI,Machine Learning,57,19.3
+dbt,Data Engineering,56,19.0
+Time Management,Soft Skills,50,16.9
+Machine Learning,Machine Learning,48,16.3
+Azure,Cloud Platforms,43,14.6
+Regression,Statistics & Experimentation,41,13.9
+Looker,Visualization Tools,41,13.9
+NumPy,Programming & Query Languages,39,13.2
+BigQuery,Data Engineering,36,12.2
+Databricks,Data Engineering,35,11.9
+AWS,Cloud Platforms,32,10.8
+Spark,Data Engineering,31,10.5
+Airflow,Data Engineering,31,10.5
+Google Analytics,Tools,30,10.2
+R,Programming & Query Languages,29,9.8
+Hypothesis Testing,Statistics & Experimentation,23,7.8
+Scikit-learn,Machine Learning,19,6.4
+Matplotlib,Visualization Tools,16,5.4
+NoSQL,Data Engineering,13,4.4
+Seaborn,Visualization Tools,11,3.7
+MongoDB,Data Engineering,8,2.7
+Six Sigma,Certifications,5,1.7
